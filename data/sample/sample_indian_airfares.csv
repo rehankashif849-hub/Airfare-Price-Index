@@ -1,0 +1,13 @@
+airline,flight_number,origin_airport,destination_airport,travel_date,departure_time,arrival_time,fare_amount,currency,stops,cabin_class,passengers
+IndiGo,6E-201,DEL,BOM,2026-09-15,07:15,09:30,5420,INR,0,economy,1
+Air India,AI-865,DEL,BOM,2026-09-15,10:00,12:15,5890,INR,0,economy,1
+IndiGo,6E-512,BOM,BLR,2026-09-15,08:30,10:15,4350,INR,0,economy,1
+Akasa Air,QP-1305,BOM,BLR,2026-09-15,14:20,16:05,4120,INR,0,economy,1
+Air India,AI-502,DEL,BLR,2026-09-15,06:45,09:35,6250,INR,0,economy,1
+IndiGo,6E-641,BLR,HYD,2026-09-15,11:10,12:25,3280,INR,0,economy,1
+IndiGo,6E-215,DEL,BOM,2026-10-15,07:15,09:30,5980,INR,0,economy,1
+Air India,AI-865,DEL,BOM,2026-10-15,10:00,12:15,6410,INR,0,economy,1
+IndiGo,6E-512,BOM,BLR,2026-10-15,08:30,10:15,4680,INR,0,economy,1
+Akasa Air,QP-1305,BOM,BLR,2026-10-15,14:20,16:05,4490,INR,0,economy,1
+Air India,AI-502,DEL,BLR,2026-10-15,06:45,09:35,6790,INR,0,economy,1
+IndiGo,6E-641,BLR,HYD,2026-10-15,11:10,12:25,3510,INR,0,economy,1
